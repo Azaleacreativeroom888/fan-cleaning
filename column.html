@@ -78,6 +78,29 @@
   .yonkoma .panel:last-of-type { margin-bottom: 0; }
   .yonkoma .cap { font-size: 0.9rem; margin-top: 8px; text-align: center; }
 
+  /* report link box */
+  .report-link {
+    display: flex; align-items: center; gap: 18px;
+    border: 2px solid var(--blue); border-radius: 16px;
+    padding: 20px 24px; background: var(--blue-pale);
+    box-shadow: 0 4px 0 var(--blue-light);
+    transition: transform .2s, box-shadow .2s;
+  }
+  .report-link:hover { transform: translateY(2px); box-shadow: 0 2px 0 var(--blue-light); }
+  .report-link .icon {
+    font-size: 2rem; width: 60px; height: 60px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--white); border: 2px solid var(--blue-light); border-radius: 14px;
+  }
+  .report-link .text { flex: 1; min-width: 0; }
+  .report-link .tag {
+    display: inline-block; background: var(--blue); color: var(--white);
+    font-size: 0.72rem; padding: 0 12px; border-radius: 999px; margin-bottom: 2px;
+  }
+  .report-link .title { display: block; font-weight: bold; font-size: 1.1rem; color: var(--blue-deep); }
+  .report-link .desc { display: block; font-size: 0.85rem; color: var(--muted, #6f87a3); }
+  .report-link .arrow { font-size: 1.6rem; color: var(--blue); }
+
   /* essay */
   .essay {
     border: 2px solid var(--blue-light); border-radius: 16px;
@@ -140,6 +163,17 @@
     <div class="panel">4コマ目</div>
     <p class="cap">「重曹とクエン酸」（準備中）</p>
   </div>
+
+  <h2>特集レポート</h2>
+  <a class="report-link" href="report1.html">
+    <div class="icon">🧹</div>
+    <div class="text">
+      <span class="tag">REPORT 1</span>
+      <span class="title">掃除チャレンジ成功？失敗？</span>
+      <span class="desc">やってみた結果をまとめたレポートです。</span>
+    </div>
+    <span class="arrow">›</span>
+  </a>
 
   <h2>読みもの</h2>
 
