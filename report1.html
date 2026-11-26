@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>掃除チャレンジ成功？失敗？ | おそうじ study room</title>
+<style>
+  :root {
+    --blue: #2f7fd6;
+    --blue-deep: #1b4f94;
+    --blue-light: #e8f2fc;
+    --blue-pale: #f4f9fe;
+    --white: #ffffff;
+    --text: #1f3550;
+    --muted: #6f87a3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Hiragino Maru Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.8;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  header {
+    background: var(--white);
+    border-bottom: 3px solid var(--blue);
+    position: sticky; top: 0; z-index: 10;
+  }
+  .header-inner {
+    max-width: 960px; margin: 0 auto; padding: 12px 20px;
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+  .logo { font-weight: bold; font-size: 1.2rem; color: var(--blue-deep); }
+  .logo span { color: var(--blue); }
+  nav { display: flex; gap: 18px; font-size: 0.95rem; }
+  nav a { padding: 2px 4px; border-bottom: 2px solid transparent; }
+  nav a:hover, nav a.current { border-bottom-color: var(--blue); color: var(--blue); }
+
+  .page-title {
+    background: linear-gradient(180deg, var(--blue-light), var(--white));
+    padding: 40px 20px 24px; text-align: center;
+  }
+  .page-title .tag {
+    display: inline-block; background: var(--blue); color: var(--white);
+    font-size: 0.78rem; padding: 0 14px; border-radius: 999px; margin-bottom: 8px;
+  }
+  .page-title h1 { font-size: 1.8rem; color: var(--blue-deep); line-height: 1.4; }
+
+  main { max-width: 700px; margin: 0 auto; padding: 16px 20px 60px; }
+
+  /* diary box */
+  .diary {
+    border: 2px solid var(--blue); border-radius: 16px;
+    background: var(--white); overflow: hidden;
+    box-shadow: 0 5px 0 var(--blue-light);
+  }
+  .diary-head {
+    background: var(--blue); color: var(--white);
+    padding: 12px 24px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  }
+  .diary-head time { font-size: 1.15rem; font-weight: bold; letter-spacing: 1px; }
+  .diary-head .sub { font-size: 0.8rem; opacity: 0.9; }
+
+  .diary-body { padding: 8px 28px 24px; }
+  .entry { padding: 18px 0; border-bottom: 2px dashed var(--blue-light); }
+  .entry:last-child { border-bottom: none; padding-bottom: 0; }
+  .entry h2 { font-size: 0.95rem; color: var(--blue); margin-bottom: 6px; }
+  .entry h2::before { content: '✎ '; }
+  .entry p { font-size: 0.97rem; margin-bottom: 8px; }
+  .entry p:last-child { margin-bottom: 0; }
+  .entry ul { margin: 0 0 8px 1.4em; font-size: 0.97rem; }
+  .verdict {
+    display: inline-block; background: var(--blue-pale); border: 2px solid var(--blue);
+    color: var(--blue-deep); font-weight: bold; border-radius: 999px;
+    padding: 0 18px; margin-bottom: 8px;
+  }
+
+  .back-link {
+    display: inline-block; margin-top: 32px; font-size: 0.9rem; color: var(--blue);
+    border: 2px solid var(--blue-light); border-radius: 999px; padding: 6px 18px;
+  }
+  .back-link:hover { border-color: var(--blue); }
+
+  footer {
+    background: var(--blue-deep); color: var(--white);
+    text-align: center; padding: 22px 20px; font-size: 0.85rem;
+  }
+
+  @media (max-width: 600px) {
+    nav { gap: 12px; font-size: 0.85rem; }
+    .diary-body { padding: 4px 20px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">おそうじ<span>study</span>room</a>
+    <nav>
+      <a href="index.html">ホーム</a>
+      <a href="blog.html">ブログ</a>
+      <a href="column.html" class="current">コラム</a>
+      <a href="about.html">about</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-title">
+  <span class="tag">REPORT 1</span>
+  <h1>掃除チャレンジ成功？失敗？</h1>
+</section>
+
+<main>
+
+  <!-- 内容は仮の文章です。自分の体験に書き換えてください -->
+
+  <article class="diary">
+    <div class="diary-head">
+      <time datetime="2026-11-26">2026.11.26（木）</time>
+      <span class="sub">掃除チャレンジ日記</span>
+    </div>
+    <div class="diary-body">
+
+      <section class="entry">
+        <h2>どういったことをしたか</h2>
+        <p>今日は、チャレンジした掃除の内容をここに書きます。どこを、どんな道具や洗剤で、どのくらいの時間をかけて掃除したのかをまとめます。</p>
+        <ul>
+          <li>掃除した場所：</li>
+          <li>使ったもの：</li>
+          <li>かけた時間：</li>
+        </ul>
+      </section>
+
+      <section class="entry">
+        <h2>成功？失敗？</h2>
+        <span class="verdict">成功 or 失敗 をここに</span>
+        <p>結果をくわしく書きます。汚れはきれいに落ちたのか、思ったとおりにいかなかった部分はどこか、など。</p>
+      </section>
+
+      <section class="entry">
+        <h2>感想</h2>
+        <p>やってみて感じたことを自由に書きます。うまくいったコツや、次にやるならこうしたい、という反省もここに。</p>
+      </section>
+
+    </div>
+  </article>
+
+  <a class="back-link" href="column.html">← コラムに戻る</a>
+
+</main>
+
+<footer>
+  <p>&copy; おそうじ study room</p>
+</footer>
+
+</body>
+</html>
